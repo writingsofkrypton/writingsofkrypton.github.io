@@ -4,9 +4,44 @@ Contact: kryptongemsofn[at]protonmail[dot]me
 
 # Pieces
 
-[Link Fall](https://docs.google.com/viewer?url=https://github.com/writingsofkrypton/writingsofkrypton.github.io/raw/refs/heads/main/writings/Fall.pdf)
+[Fall](https://docs.google.com/viewer?url=https://github.com/writingsofkrypton/writingsofkrypton.github.io/raw/refs/heads/main/writings/Fall.pdf)
 
 # Poems
 
+[Fires that do not wither](https://docs.google.com/viewer?url=https://github.com/writingsofkrypton/writingsofkrypton.github.io/raw/refs/heads/main/writings/Firesthatdontwither.pdf)
+
+[Gratitute in Retrospection](https://docs.google.com/viewer?url=https://github.com/writingsofkrypton/writingsofkrypton.github.io/raw/refs/heads/main/writings/gratefulnessinretrospection.pdf)
+
+[A Pair of Shiny Dice](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/APairOfShinyDice.txt)
+
+[Death](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Death.txt)
+
+[Dispair](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Despair.txt)
+
+[Drown](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Drown.txt)
+
+[Emptiness](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Emptiness.txt)
+
+[Human in Capitalism](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/HumanInCapitalism.txt)
+
+[Modern Society](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/ModernSociety.txt)
+
+[People](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/People.txt)
+
+[Rebel](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Rebel.txt)
+
+[Solitude](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Solitude.txt)
+
+[Suicide](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Suicide.txt)
+
+[Surprise](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Surprise.txt)
+
+[Threads](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Threads.txt)
+
+[Toska](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Toska.txt)
+
+[Trust](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Trust.txt)
+
+[Will](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Will.txt)
 
 Hopefully some more is coming... 

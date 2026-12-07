@@ -10,7 +10,7 @@ Contact: kryptongemsofn[at]protonmail[dot]me
 
 [Fires that do not wither](https://docs.google.com/viewer?url=https://github.com/writingsofkrypton/writingsofkrypton.github.io/raw/refs/heads/main/writings/Firesthatdontwither.pdf)
 
-[Gratitute in Retrospection](https://docs.google.com/viewer?url=https://github.com/writingsofkrypton/writingsofkrypton.github.io/raw/refs/heads/main/writings/gratefulnessinretrospection.pdf)
+[Gratitude in Retrospection](https://docs.google.com/viewer?url=https://github.com/writingsofkrypton/writingsofkrypton.github.io/raw/refs/heads/main/writings/gratefulnessinretrospection.pdf)
 
 [A Pair of Shiny Dice](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/APairOfShinyDice.txt)
 

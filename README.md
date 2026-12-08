@@ -44,4 +44,8 @@ Contact: kryptongemsofn[at]protonmail[dot]me
 
 [Will](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Will.txt)
 
+# Essays
+
+[On Robots](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/OnRobots.txt)
+
 Hopefully some more is coming... 

@@ -50,7 +50,7 @@ Contact: kryptongemsofn[at]protonmail[dot]me
 
 [Birth](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/Birth.txt)
 
-[For Her](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/ForHer.txt)
+[For Her, My Penance](https://raw.githubusercontent.com/writingsofkrypton/writingsofkrypton.github.io/refs/heads/main/writings/ForHer.txt)
 
 Hopefully some more is coming...
 Hopefully more are not coming...
